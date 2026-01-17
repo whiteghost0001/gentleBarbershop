@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional barbershop services - Quality haircuts, beard trims, and home services">
+    <title>The Gentleman's Cut | Premium Barbershop</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">The Gentleman's Cut</a>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">The Gentleman's Cut</h1>
+            <p class="hero-tagline">Premium grooming services for the modern gentleman</p>
+            <!-- WhatsApp number updated to 09056111688 -->
+            <a href="https://wa.me/2349056111688" class="cta-button" target="_blank" rel="noopener noreferrer">
+                Book on WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Professional services tailored to your style</p>
+            
+            <div class="services-grid">
+                <!-- Service 1: Haircut -->
+                <div class="service-card">
+                    <div class="service-icon">✂️</div>
+                    <h3>Haircut</h3>
+                    <p class="service-description">Precision cuts tailored to your face shape and personal style. Includes hot towel shave.</p>
+                    <!-- Price updated to Naira -->
+                    <p class="service-price">₦3,500</p>
+                    <a href="https://wa.me/2349056111688?text=I%20want%20to%20book%20a%20haircut" class="service-btn" target="_blank" rel="noopener noreferrer">Book Now</a>
+                </div>
+
+                <!-- Service 2: Beard Trim -->
+                <div class="service-card">
+                    <div class="service-icon">🧔</div>
+                    <h3>Beard Trim</h3>
+                    <p class="service-description">Expert beard shaping and trimming to maintain your perfect look. Includes styling.</p>
+                    <!-- Price updated to Naira -->
+                    <p class="service-price">₦2,000</p>
+                    <a href="https://wa.me/2349056111688?text=I%20want%20to%20book%20a%20beard%20trim" class="service-btn" target="_blank" rel="noopener noreferrer">Book Now</a>
+                </div>
+
+                <!-- Service 3: Home Service -->
+                <div class="service-card">
+                    <div class="service-icon">🏠</div>
+                    <h3>Home Service</h3>
+                    <p class="service-description">Premium grooming in the comfort of your home. We bring all equipment to you.</p>
+                    <!-- Price updated to Naira -->
+                    <p class="service-price">₦5,000</p>
+                    <a href="https://wa.me/2349056111688?text=I%20want%20to%20book%20home%20service" class="service-btn" target="_blank" rel="noopener noreferrer">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Our Gallery</h2>
+            <p class="section-subtitle">Some of our recent work</p>
+            
+            <!-- 
+                =====================================================
+                GOOGLE DRIVE IMAGE GALLERY - CONFIGURATION
+                =====================================================
+                
+                OWNER: To update gallery images from Google Drive:
+                
+                OPTION 1 - For Automatic Loading (requires API key):
+                1. Get a Google Drive API key from Google Cloud Console
+                2. Replace 'YOUR_API_KEY' in the JavaScript code
+                3. The gallery will auto-load all images from your folder
+                
+                OPTION 2 - Manual Configuration (Recommended):
+                1. Go to your Google Drive folder: 
+                   https://drive.google.com/drive/folders/1Ff7RYve9NTBn5SuZCHUah4lRRVLAO_vi
+                2. Make images public (Right-click > Share > Anyone with link)
+                3. For each image, get the file ID from the URL:
+                   drive.google.com/file/d/[FILE_ID]/view
+                4. Add the file IDs to the googleDriveImageIds array in the JavaScript
+                
+                Current folder ID: 1Ff7RYve9NTBn5SuZCHUah4lRRVLAO_vi
+                =====================================================
+            -->
+            
+            <!-- Dynamic gallery grid - images loaded via JavaScript from Google Drive -->
+            <div class="gallery-grid" id="google-drive-gallery">
+                <!-- Loading placeholder - images will be inserted here by JavaScript -->
+                <div class="gallery-loading">
+                    <p>Loading gallery...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-subtitle">Get in touch or visit us</p>
+            
+            <div class="contact-grid">
+                <!-- Phone -->
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Phone</h3>
+                    <!-- WhatsApp number updated to 09056111688 -->
+                    <p><a href="tel:+2349056111688">0905 611 1688</a></p>
+                    <p class="contact-note">Call or WhatsApp us</p>
+                </div>
+
+                <!-- Location -->
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Location</h3>
+                    <!-- Address updated to Karji, Kaduna -->
+                    <p>Karji</p>
+                    <p>Kaduna</p>
+                    <p class="contact-note">Easy parking available</p>
+                </div>
+
+                <!-- Working Hours -->
+                <div class="contact-card">
+                    <div class="contact-icon">🕐</div>
+                    <h3>Working Hours</h3>
+                    <p>Mon - Fri: 9:00 AM - 8:00 PM</p>
+                    <p>Saturday: 10:00 AM - 6:00 PM</p>
+                    <p>Sunday: Closed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 The Gentleman's Cut. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <!-- WhatsApp number updated to 09056111688 -->
+    <a href="https://wa.me/2349056111688" 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <!-- JavaScript for interactions -->
+    <script>
+        // =====================================================
+        // GOOGLE DRIVE GALLERY CONFIGURATION
+        // =====================================================
+        // 
+        // OWNER: To load images from your Google Drive folder:
+        //
+        // Your Google Drive folder link:
+        // https://drive.google.com/drive/folders/1Ff7RYve9NTBn5SuZCHUah4lRRVLAO_vi
+        //
+        // To add images to gallery:
+        // 1. Go to your Google Drive folder (link above)
+        // 2. Make images public (Right-click > Share > Anyone with link)
+        // 3. Get file ID from image URL: drive.google.com/file/d/[FILE_ID]/view
+        // 4. Add file IDs to googleDriveImageIds array (see loadGoogleDriveImagesFromConfig function)
+        //
+        // Current folder ID: 1Ff7RYve9NTBn5SuZCHUah4lRRVLAO_vi
+        // =====================================================
+        
+        const GOOGLE_DRIVE_FOLDER_ID = '1Ff7RYve9NTBn5SuZCHUah4lRRVLAO_vi';
+        
+        // =====================================================
+        // END GOOGLE DRIVE CONFIGURATION
+        // =====================================================
+
+        // Wait for DOM to be fully loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Load Google Drive gallery
+            loadGoogleDriveGallery();
+            
+            // Mobile menu toggle
+            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+            const navLinks = document.querySelector('.nav-links');
+            
+            if (mobileMenuBtn && navLinks) {
+                mobileMenuBtn.addEventListener('click', function() {
+                    navLinks.classList.toggle('active');
+                    mobileMenuBtn.classList.toggle('active');
+                });
+            }
+
+            // Close mobile menu when clicking on a link
+            const navLinksItems = document.querySelectorAll('.nav-links a');
+            navLinksItems.forEach(link => {
+                link.addEventListener('click', function() {
+                    navLinks.classList.remove('active');
+                    mobileMenuBtn.classList.remove('active');
+                });
+            });
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    if (targetElement) {
+                        const navbarHeight = document.querySelector('.navbar').offsetHeight;
+                        const targetPosition = targetElement.offsetTop - navbarHeight;
+                        
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // Navbar background change on scroll
+            const navbar = document.querySelector('.navbar');
+            let lastScroll = 0;
+
+            window.addEventListener('scroll', function() {
+                const currentScroll = window.pageYOffset;
+                
+                if (currentScroll > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+                
+                lastScroll = currentScroll;
+            });
+
+            // Add animation on scroll for cards
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-in');
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all cards
+            document.querySelectorAll('.service-card, .contact-card, .gallery-item').forEach(card => {
+                observer.observe(card);
+            });
+        });
+
+        /**
+         * Load images from Google Drive folder
+         * This function fetches images dynamically from Google Drive
+         * Gallery updates automatically when new images are added to the folder
+         */
+        async function loadGoogleDriveGallery() {
+            const galleryContainer = document.getElementById('google-drive-gallery');
+            
+            try {
+                // Try to use Google Drive API first
+                const files = await listGoogleDriveFiles(GOOGLE_DRIVE_FOLDER_ID);
+                
+                // Clear loading message
+                galleryContainer.innerHTML = '';
+                
+                if (files.length === 0) {
+                    // No images found, try manual configuration
+                    loadGoogleDriveImagesFromConfig(galleryContainer);
+                    return;
+                }
+                
+                // Create gallery items for each image
+                files.forEach((file) => {
+                    if (file.mimeType.startsWith('image/')) {
+                        const galleryItem = createGalleryItemFromId(file.id, file.name);
+                        galleryContainer.appendChild(galleryItem);
+                    }
+                });
+                
+                // Re-observe new gallery items for scroll animation
+                observeNewGalleryItems();
+                
+            } catch (error) {
+                // Google Drive API not available, use manual configuration
+                console.log('Using manual Google Drive image configuration');
+                loadGoogleDriveImagesFromConfig(galleryContainer);
+            }
+        }
+
+        /**
+         * Load Google Drive images from manual configuration
+         * Add your Google Drive image file IDs here
+         * 
+         * HOW TO GET IMAGE FILE IDs:
+         * 1. Go to your Google Drive folder: https://drive.google.com/drive/folders/1Ff7RYve9NTBn5SuZCHUah4lRRVLAO_vi
+         * 2. Right-click on an image > Share > Change to "Anyone with link"
+         * 3. Right-click on the image > Open with > Google Photos (or double-click)
+         * 4. Look at the URL: drive.google.com/file/d/[FILE_ID]/view
+         * 5. Copy the FILE_ID and add it to the array below
+         */
+        function loadGoogleDriveImagesFromConfig(container) {
+            // =====================================================
+            // MANUAL IMAGE CONFIGURATION
+            // Add your Google Drive image file IDs below
+            // =====================================================
+            
+            // Example: If image URL is drive.google.com/file/d/ABC123XYZ/view
+            // Then file ID is: ABC123XYZ
+            const googleDriveImageIds = [
+                // Add your Google Drive image file IDs here
+                // Format: 'FILE_ID_FROM_GOOGLE_DRIVE'
+                
+                // Example: '1abc123def456ghi789jkl012mno345p'
+                // Uncomment and add your real file IDs below:
+                
+                // 'YOUR_IMAGE_FILE_ID_1',
+                // 'YOUR_IMAGE_FILE_ID_2',
+                // 'YOUR_IMAGE_FILE_ID_3',
+                // 'YOUR_IMAGE_FILE_ID_4',
+            ];
+            
+            // Clear loading message
+            container.innerHTML = '';
+            
+            if (googleDriveImageIds.length === 0) {
+                // No configured images, use fallback
+                loadFallbackImages(container);
+                return;
+            }
+            
+            // Create gallery items for each configured image
+            googleDriveImageIds.forEach((fileId, index) => {
+                const galleryItem = createGalleryItemFromId(fileId, `Gallery Image ${index + 1}`);
+                container.appendChild(galleryItem);
+            });
+            
+            observeNewGalleryItems();
+        }
+
+        /**
+         * Create a gallery item from Google Drive file ID
+         * Clicking the image will take you to the Google Drive folder
+         */
+        function createGalleryItemFromId(fileId, name) {
+            const item = document.createElement('div');
+            item.className = 'gallery-item';
+            
+            // Google Drive direct image URL
+            const imageUrl = `https://drive.google.com/uc?export=view&id=${fileId}`;
+            
+            // Google Drive folder link - click image to open folder
+            const folderLink = 'https://drive.google.com/drive/folders/1Ff7RYve9NTBn5SuZCHUah4lRRVLAO_vi';
+            
+            item.innerHTML = `
+                <a href="${folderLink}" target="_blank" rel="noopener noreferrer" class="gallery-link">
+                    <img src="${imageUrl}" 
+                         alt="${name}" 
+                         loading="lazy"
+                         onerror="this.src='https://via.placeholder.com/500x500?text=Image+Not+Found'">
+                    <div class="gallery-overlay">
+                        <span>${name}</span>
+                    </div>
+                </a>
+            `;
+            
+            return item;
+        }
+
+        /**
+         * List files in a Google Drive folder
+         * Uses the Google Drive API - requires API key for full functionality
+         * Falls back to predefined images if API call fails
+         */
+        async function listGoogleDriveFiles(folderId) {
+            // Try to use Google Drive API (requires API key)
+            // For public folders without API key, this may fail
+            const apiUrl = `https://www.googleapis.com/drive/v3/files?q='${folderId}'+in+parents+and+mimeType+startsWith+'image/'&key=YOUR_API_KEY&fields=files(id,name,mimeType)`;
+            
+            try {
+                const response = await fetch(apiUrl);
+                if (!response.ok) {
+                    throw new Error('API request failed');
+                }
+                const data = await response.json();
+                return data.files || [];
+            } catch (error) {
+                // If no API key or API fails, throw error to trigger fallback
+                throw new Error('Google Drive API not configured');
+            }
+        }
+
+        /**
+         * Create a gallery item HTML element
+         */
+        function createGalleryItem(file) {
+            const item = document.createElement('div');
+            item.className = 'gallery-item';
+            
+            // Get direct image URL from Google Drive
+            // Using the file ID to construct the direct link
+            const imageUrl = `https://drive.google.com/uc?export=view&id=${file.id}`;
+            
+            // Create proper URL for display
+            const displayUrl = `https://lh3.googleusercontent.com/d/${file.id}=w500-h500`;
+            
+            item.innerHTML = `
+                <img src="${displayUrl}" 
+                     alt="${file.name}" 
+                     loading="lazy"
+                     onerror="this.src='${imageUrl}'">
+                <div class="gallery-overlay">
+                    <span>${file.name.replace(/\.[^/.]+$/, '')}</span>
+                </div>
+            `;
+            
+            return item;
+        }
+
+        /**
+         * Fallback images when Google Drive is not configured
+         * These are default placeholder images
+         * Clicking opens the Google Drive folder
+         */
+        function loadFallbackImages(container) {
+            const fallbackImages = [
+                {
+                    url: 'https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=500&h=500&fit=crop',
+                    alt: 'Classic Fade'
+                },
+                {
+                    url: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=500&h=500&fit=crop',
+                    alt: 'Beard Trim'
+                },
+                {
+                    url: 'https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=500&h=500&fit=crop',
+                    alt: 'Hair Styling'
+                },
+                {
+                    url: 'https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=500&h=500&fit=crop',
+                    alt: 'Full Service'
+                }
+            ];
+            
+            // Google Drive folder link
+            const folderLink = 'https://drive.google.com/drive/folders/1Ff7RYve9NTBn5SuZCHUah4lRRVLAO_vi';
+            
+            fallbackImages.forEach((img, index) => {
+                const item = document.createElement('div');
+                item.className = 'gallery-item';
+                item.innerHTML = `
+                    <a href="${folderLink}" target="_blank" rel="noopener noreferrer" class="gallery-link">
+                        <img src="${img.url}" 
+                             alt="${img.alt}" 
+                             loading="lazy"
+                             onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=500&h=500&fit=crop'">
+                        <div class="gallery-overlay">
+                            <span>${img.alt}</span>
+                        </div>
+                    </a>
+                `;
+                container.appendChild(item);
+            });
+            
+            observeNewGalleryItems();
+        }
+
+        /**
+         * Observe newly added gallery items for scroll animation
+         */
+        function observeNewGalleryItems() {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-in');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.gallery-item').forEach(item => {
+                observer.observe(item);
+            });
+        }
+    </script>
+</body>
+</html>
